@@ -5,11 +5,13 @@ For our global variables we'll need:
 
 ```
 userDetails[6][7][20] = 
-["bookingID (EG: "Smith24")",
+["bookingID (EG: "Smith24") ",
  "numGuests (EG: "5") ",
  "boardType (EG: "FB") ",
  "lengthOfStay (EG: "3") ",
- "dailyWakeupCall (EG: "true") "
+ "dailyWakeupCall (EG: "true") ",
+ "numTablesBooked (EG: "1") ",
+ "
 ] ["bookingID", "numGuests"...]
 ```
 ## An array (booleans) of rooms and whether or not they're taken:
@@ -19,10 +21,12 @@ availableRooms[true, true, true, true, true, true]
 ```
 
 # Dinner Table Booking:
-## An array (booleans) of tables and whether or not they're taken
+## An array of tables and whether or not they're taken
 
 ```
-availableTables[true,true,true]
+availableTables[2][3] = 
+[true, true, true] // whether tables Endor, Naboo and Tatooine are available at 7pm
+[true, true, true] // whether tables Endor, Naboo and Tatooine are available at 9pm
 ```
 
 # CheckOut
