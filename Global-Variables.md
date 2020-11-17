@@ -11,6 +11,7 @@ userDetails[6][7][20] =
  "lengthOfStay (EG: "3") ",
  "dailyWakeupCall (EG: "true") ",
  "numTablesBooked (EG: "1") ",
+"guestAge (EG: "65")",
  "
 ] ["bookingID", "numGuests"...]
 ```
