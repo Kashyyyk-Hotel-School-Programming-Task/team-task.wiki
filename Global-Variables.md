@@ -11,8 +11,8 @@ userDetails[6][7][20] =
  "lengthOfStay (EG: "3") ",
  "dailyWakeupCall (EG: "true") ",
  "numTablesBooked (EG: "1") ",
-"guestAge (EG: "65")",
- "
+ "guestAge (EG: "65")",
+ "roomNum (EG: "2") "
 ] ["bookingID", "numGuests"...]
 ```
 ## An array (booleans) of rooms and whether or not they're taken:
